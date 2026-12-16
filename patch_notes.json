@@ -1,4 +1,9 @@
 {
+    "0.6108": {
+        "Additions": [
+            "- Added new patching system."
+        ]
+    },
     "0.6107b": {
         "Fixes": [
             "- Fixed Academy missing 'pta_president_left_academy' attribute."
